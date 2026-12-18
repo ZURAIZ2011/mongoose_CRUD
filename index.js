@@ -4,7 +4,7 @@ import "dotenv/config"
 const app = express()
 const port = 3000
 app.use (express.json())
-
+// hello 
 import dns from "dns";
 
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
