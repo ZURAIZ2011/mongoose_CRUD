@@ -9,7 +9,6 @@ import dns from "dns";
 
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
 
- MONGO_URI = "mongodb+srv://muhammadzuraiz3579_db_user:babar123@zuraiz.lbduwge.mongodb.net/management"
 
 mongoose
   .connect(process.env.MONGO_URI)
